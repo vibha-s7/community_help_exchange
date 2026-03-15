@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Community Help Exchange</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!--  NAVIGATION                                        -->
+<!-- ═══════════════════════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo" onclick="showPage('home')">
+      <span class="logo-icon"><i class="fa-solid fa-hands-holding-circle"></i></span>
+      <span class="logo-text">Community<b>Help</b></span>
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#" onclick="showPage('home')" class="nav-link active" data-page="home">Home</a></li>
+      <li><a href="#" onclick="showPage('offer')" class="nav-link" data-page="offer">Offer Help</a></li>
+      <li><a href="#" onclick="showPage('request')" class="nav-link" data-page="request">Request Help</a></li>
+      <li><a href="#" onclick="showPage('categories')" class="nav-link" data-page="categories">Categories</a></li>
+      <li><a href="#" onclick="showPage('ngo')" class="nav-link" data-page="ngo">NGO Collaboration</a></li>
+      <li><a href="#" onclick="showPage('register')" class="nav-cta">Login / Register</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!--  PAGE: HOME                                        -->
+<!-- ═══════════════════════════════════════════════════ -->
+<main id="page-home" class="page active">
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1600&q=80" alt="Volunteers helping community" class="hero-img"/>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <span class="hero-tag"><i class="fa-solid fa-circle-check"></i> Trusted by 12,000+ helpers across India</span>
+      <h1 class="hero-title">Where Kindness<br><em>Meets Community</em></h1>
+      <p class="hero-desc">Connect with volunteers, NGOs, and people who need support. Whether you have skills to share or need a helping hand — you're in the right place.</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="showPage('offer')"><i class="fa-solid fa-hand-holding-heart"></i> Offer Help</button>
+        <button class="btn-outline" onclick="showPage('request')"><i class="fa-solid fa-circle-question"></i> Request Help</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>4,800+</strong><span>Volunteers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>320+</strong><span>NGO Partners</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>9,600+</strong><span>Requests Fulfilled</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Introduction -->
+  <section class="intro-section">
+    <div class="container">
+      <div class="intro-grid">
+        <div class="intro-text">
+          <span class="section-tag">Our Mission</span>
+          <h2>Building stronger communities, one connection at a time</h2>
+          <p>Community Help Exchange is a free platform that bridges the gap between those who want to help and those who need it. From education and healthcare to legal aid and technical support — we believe every skill has the power to change a life.</p>
+          <p>Whether you're an individual, a student, a professional, or an NGO — this platform is built for you.</p>
+          <a href="#" onclick="showPage('register')" class="btn-primary btn-sm">Join the Community</a>
+        </div>
+        <div class="intro-images">
+          <div class="img-card img-card-1">
+            <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=600&q=80" alt="Community volunteers"/>
+          </div>
+          <div class="img-card img-card-2">
+            <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=400&q=80" alt="NGO teamwork"/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it Works -->
+  <section class="how-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Simple Process</span>
+        <h2>How It Works</h2>
+        <p>Get started in three simple steps — no complicated sign-ups, no fees.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <div class="step-icon"><i class="fa-solid fa-user-plus"></i></div>
+          <h3>Create Your Profile</h3>
+          <p>Sign up as a volunteer, an NGO partner, or someone seeking help. Add your skills, location, and availability.</p>
+        </div>
+        <div class="step-connector"><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <div class="step-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+          <h3>Browse or Post</h3>
+          <p>Browse help requests in your area or post your own request. Volunteers can also list the skills they want to offer.</p>
+        </div>
+        <div class="step-connector"><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <div class="step-icon"><i class="fa-solid fa-handshake"></i></div>
+          <h3>Connect & Help</h3>
+          <p>Connect directly, coordinate, and make a difference. Track your impact and build lasting community bonds.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Preview -->
+  <section class="categories-preview">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Browse by Need</span>
+        <h2>Categories of Help</h2>
+        <p>Find the right support across a wide range of community needs.</p>
+      </div>
+      <div class="cat-grid">
+        <div class="cat-card" onclick="showPage('categories')">
+          <div class="cat-img"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&q=80" alt="Education"/></div>
+          <div class="cat-body">
+            <div class="cat-icon edu"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3>Education</h3>
+            <p>Tutoring, mentoring, scholarship guidance, and skill workshops.</p>
+            <span class="cat-count">142 active requests</span>
+          </div>
+        </div>
+        <div class="cat-card" onclick="showPage('categories')">
+          <div class="cat-img"><img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=400&q=80" alt="Healthcare"/></div>
+          <div class="cat-body">
+            <div class="cat-icon health"><i class="fa-solid fa-heart-pulse"></i></div>
+            <h3>Healthcare</h3>
+            <p>Medical guidance, mental health support, and health camp assistance.</p>
+            <span class="cat-count">98 active requests</span>
+          </div>
+        </div>
+        <div class="cat-card" onclick="showPage('categories')">
+          <div class="cat-img"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&q=80" alt="Technical Support"/></div>
+          <div class="cat-body">
+            <div class="cat-icon tech"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>Technical Support</h3>
+            <p>IT assistance, digital literacy, web development, and software help.</p>
+            <span class="cat-count">76 active requests</span>
+          </div>
+        </div>
+        <div class="cat-card" onclick="showPage('categories')">
+          <div class="cat-img"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=400&q=80" alt="Event Volunteering"/></div>
+          <div class="cat-body">
+            <div class="cat-icon event"><i class="fa-solid fa-calendar-check"></i></div>
+            <h3>Event Volunteering</h3>
+            <p>Organize and support community drives, fundraisers, and awareness events.</p>
+            <span class="cat-count">54 active requests</span>
+          </div>
+        </div>
+        <div class="cat-card" onclick="showPage('categories')">
+          <div class="cat-img"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=400&q=80" alt="Legal Counseling"/></div>
+          <div class="cat-body">
+            <div class="cat-icon legal"><i class="fa-solid fa-scale-balanced"></i></div>
+            <h3>Legal / Counseling</h3>
+            <p>Pro bono legal advice, counseling, and rights awareness support.</p>
+            <span class="cat-count">33 active requests</span>
+          </div>
+        </div>
+      </div>
+      <div class="section-cta">
+        <button class="btn-outline" onclick="showPage('categories')">View All Categories <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- NGO Section -->
+  <section class="ngo-section">
+    <div class="container">
+      <div class="ngo-grid">
+        <div class="ngo-img-wrap">
+          <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=700&q=80" alt="NGO collaboration"/>
+          <div class="ngo-badge"><i class="fa-solid fa-award"></i> 320+ NGOs Onboarded</div>
+        </div>
+        <div class="ngo-text">
+          <span class="section-tag">For Organizations</span>
+          <h2>NGO Collaboration Hub</h2>
+          <p>Are you an NGO or community organization? Partner with us to find dedicated volunteers, post your resource requirements, and manage your help campaigns — all from one dashboard.</p>
+          <ul class="ngo-features">
+            <li><i class="fa-solid fa-check"></i> Post volunteer requirements</li>
+            <li><i class="fa-solid fa-check"></i> Manage campaigns & events</li>
+            <li><i class="fa-solid fa-check"></i> Track volunteer hours</li>
+            <li><i class="fa-solid fa-check"></i> Access verified volunteer profiles</li>
+          </ul>
+          <button class="btn-primary" onclick="showPage('ngo')">Explore NGO Portal <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Community Voices</span>
+        <h2>Real Stories, Real Impact</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <p>"I found a maths tutor for my daughter within 48 hours. This platform truly connects people in need with those who genuinely want to help."</p>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Priya"/>
+            <div><strong>Priya Sharma</strong><span>Parent, Pune</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card featured">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <p>"As a retired doctor, I was looking for a meaningful way to give back. Through this platform I've now helped over 60 families with free health consultations."</p>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="Dr. Mehta"/>
+            <div><strong>Dr. Ramesh Mehta</strong><span>Volunteer, Mumbai</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <p>"Our NGO partnered with Community Help Exchange and found 20 dedicated volunteers in one week. The platform is a game-changer for grassroots organizations."</p>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Amita"/>
+            <div><strong>Amita Roy</strong><span>NGO Director, Delhi</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo"><span class="logo-icon"><i class="fa-solid fa-hands-holding-circle"></i></span><span class="logo-text">Community<b>Help</b></span></div>
+          <p>Bridging compassion and community — one connection at a time.</p>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('home')">Home</a></li>
+            <li><a href="#" onclick="showPage('offer')">Offer Help</a></li>
+            <li><a href="#" onclick="showPage('request')">Request Help</a></li>
+            <li><a href="#" onclick="showPage('categories')">Categories</a></li>
+            <li><a href="#" onclick="showPage('ngo')">NGO Collaboration</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Volunteer Guidelines</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p><i class="fa-solid fa-envelope"></i> hello@communityhelpexchange.org</p>
+          <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+          <p><i class="fa-solid fa-location-dot"></i> Pune, Maharashtra, India</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Community Help Exchange. Made with <i class="fa-solid fa-heart" style="color:#ef4444"></i> for communities everywhere.</p>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!--  PAGE: REGISTER                                    -->
+<!-- ═══════════════════════════════════════════════════ -->
+<main id="page-register" class="page">
+  <section class="form-page-wrap">
+    <div class="form-side-img">
+      <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900&q=80" alt="Community"/>
+      <div class="form-side-overlay">
+        <h2>Join thousands making a difference every day.</h2>
+        <p>Sign up free — no credit card required.</p>
+      </div>
+    </div>
+    <div class="form-side">
+      <div class="form-card">
+        <div class="form-header">
+          <div class="logo"><span class="logo-icon"><i class="fa-solid fa-hands-holding-circle"></i></span><span class="logo-text">Community<b>Help</b></span></div>
+          <h2>Create Your Account</h2>
+          <p>Already have an account? <a href="#" class="form-link">Log in</a></p>
+        </div>
+
+        <!-- Role Selector -->
+        <div class="role-selector">
+          <button class="role-btn active" data-role="volunteer" onclick="selectRole(this)">
+            <i class="fa-solid fa-hand-holding-heart"></i> Volunteer
+          </button>
+          <button class="role-btn" data-role="ngo" onclick="selectRole(this)">
+            <i class="fa-solid fa-building-ngo"></i> NGO
+          </button>
+          <button class="role-btn" data-role="seeker" onclick="selectRole(this)">
+            <i class="fa-solid fa-circle-question"></i> Seeking Help
+          </button>
+        </div>
+
+        <form class="form" onsubmit="handleFormSubmit(event,'register')">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <div class="input-wrap"><i class="fa-solid fa-user"></i><input type="text" placeholder="Rahul Patil" required/></div>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <div class="input-wrap"><i class="fa-solid fa-envelope"></i><input type="email" placeholder="rahul@email.com" required/></div>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Password</label>
+              <div class="input-wrap"><i class="fa-solid fa-lock"></i><input type="password" placeholder="Create a strong password" required/></div>
+            </div>
+            <div class="form-group">
+              <label>Confirm Password</label>
+              <div class="input-wrap"><i class="fa-solid fa-lock"></i><input type="password" placeholder="Repeat your password" required/></div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Your Skills <span class="label-hint">(separate with commas)</span></label>
+            <div class="input-wrap"><i class="fa-solid fa-star"></i><input type="text" placeholder="e.g. Teaching, First Aid, Web Design, Counseling"/></div>
+          </div>
+          <div class="form-group">
+            <label>Location</label>
+            <div class="input-wrap"><i class="fa-solid fa-location-dot"></i><input type="text" placeholder="City, State"/></div>
+          </div>
+          <div class="form-group">
+            <label>Phone Number <span class="label-hint">(optional)</span></label>
+            <div class="input-wrap"><i class="fa-solid fa-phone"></i><input type="tel" placeholder="+91 98765 43210"/></div>
+          </div>
+          <label class="checkbox-label">
+            <input type="checkbox" required/> I agree to the <a href="#" class="form-link">Terms of Use</a> and <a href="#" class="form-link">Privacy Policy</a>
+          </label>
+          <button type="submit" class="btn-primary btn-full">Create Account <i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!--  PAGE: OFFER HELP                                  -->
+<!-- ═══════════════════════════════════════════════════ -->
+<main id="page-offer" class="page">
+  <section class="inner-hero inner-hero-teal">
+    <div class="container">
+      <span class="section-tag light">Volunteers</span>
+      <h1>Offer Your Help</h1>
+      <p>Share your skills and time with people who need them most. Fill in the details below and we'll match you with the right requests.</p>
+    </div>
+  </section>
+  <section class="form-section">
+    <div class="container form-container-narrow">
+      <div class="form-card standalone">
+        <form class="form" onsubmit="handleFormSubmit(event,'offer')">
+          <div class="form-group">
+            <label>Your Skills <span class="label-hint">(what can you offer?)</span></label>
+            <div class="input-wrap"><i class="fa-solid fa-star"></i><input type="text" placeholder="e.g. Mathematics tutoring, Python, First Aid" required/></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Category of Help</label>
+              <div class="input-wrap select-wrap"><i class="fa-solid fa-tag"></i>
+                <select required>
+                  <option value="">Select a category</option>
+                  <option>Education</option>
+                  <option>Healthcare</option>
+                  <option>Technical Support</option>
+                  <option>Event Volunteering</option>
+                  <option>Legal / Counseling</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Mode of Help</label>
+              <div class="input-wrap select-wrap"><i class="fa-solid fa-display"></i>
+                <select required>
+                  <option value="">Select mode</option>
+                  <option>Online / Remote</option>
+                  <option>In-Person</option>
+                  <option>Both</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Availability</label>
+            <div class="availability-grid">
+              <label class="avail-check"><input type="checkbox"/><span>Monday</span></label>
+              <label class="avail-check"><input type="checkbox"/><span>Tuesday</span></label>
+              <label class="avail-check"><input type="checkbox"/><span>Wednesday</span></label>
+              <label class="avail-check"><input type="checkbox"/><span>Thursday</span></label>
+              <label class="avail-check"><input type="checkbox"/><span>Friday</span></label>
+              <label class="avail-check"><input type="checkbox"/><span>Saturday</span></label>
+              <label class="avail-check"><input type="checkbox"/><span>Sunday</span></label>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Preferred Time Slot</label>
+              <div class="input-wrap select-wrap"><i class="fa-solid fa-clock"></i>
+                <select>
+                  <option>Morning (6am–12pm)</option>
+                  <option>Afternoon (12pm–5pm)</option>
+                  <option>Evening (5pm–9pm)</option>
+                  <option>Flexible</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Location (if in-person)</label>
+              <div class="input-wrap"><i class="fa-solid fa-location-dot"></i><input type="text" placeholder="City, State"/></div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Describe the Help You Can Offer</label>
+            <div class="textarea-wrap"><i class="fa-solid fa-pen"></i><textarea rows="5" placeholder="Tell us more about your experience, what you can teach or assist with, and any relevant background..." required></textarea></div>
+          </div>
+          <div class="form-group">
+            <label>Upload Certificate / Credentials <span class="label-hint">(optional)</span></label>
+            <div class="file-upload" id="fileUpload" onclick="document.getElementById('fileInput').click()">
+              <input type="file" id="fileInput" style="display:none" onchange="updateFileLabel(this)"/>
+              <i class="fa-solid fa-cloud-arrow-up"></i>
+              <p id="fileLabel">Click to upload or drag & drop<br><span>PDF, JPG, PNG up to 5MB</span></p>
+            </div>
+          </div>
+          <button type="submit" class="btn-primary btn-full"><i class="fa-solid fa-hand-holding-heart"></i> Submit Offer</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!--  PAGE: REQUEST HELP                                -->
+<!-- ═══════════════════════════════════════════════════ -->
+<main id="page-request" class="page">
+  <section class="inner-hero inner-hero-blue">
+    <div class="container">
+      <span class="section-tag light">Community Support</span>
+      <h1>Request Help</h1>
+      <p>Tell us what you need and our community of volunteers and NGOs will reach out to assist you — quickly and with care.</p>
+    </div>
+  </section>
+  <section class="form-section">
+    <div class="container form-container-narrow">
+      <div class="form-card standalone">
+        <form class="form" onsubmit="handleFormSubmit(event,'request')">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <div class="input-wrap"><i class="fa-solid fa-user"></i><input type="text" placeholder="Full name" required/></div>
+            </div>
+            <div class="form-group">
+              <label>Contact Email</label>
+              <div class="input-wrap"><i class="fa-solid fa-envelope"></i><input type="email" placeholder="your@email.com" required/></div>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Category of Help Needed</label>
+              <div class="input-wrap select-wrap"><i class="fa-solid fa-tag"></i>
+                <select required>
+                  <option value="">Select a category</option>
+                  <option>Education</option>
+                  <option>Healthcare</option>
+                  <option>Technical Support</option>
+                  <option>Event Volunteering</option>
+                  <option>Legal / Counseling</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Urgency Level</label>
+              <div class="input-wrap select-wrap"><i class="fa-solid fa-triangle-exclamation"></i>
+                <select required>
+                  <option value="">Select urgency</option>
+                  <option>Low – flexible timeline</option>
+                  <option>Medium – within a week</option>
+                  <option>High – within 48 hours</option>
+                  <option>Urgent – immediate help needed</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Describe the Help You Need</label>
+            <div class="textarea-wrap"><i class="fa-solid fa-pen"></i><textarea rows="5" placeholder="Please describe your situation and what kind of help would make a difference for you..." required></textarea></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Location</label>
+              <div class="input-wrap"><i class="fa-solid fa-location-dot"></i><input type="text" placeholder="City, State" required/></div>
+            </div>
+            <div class="form-group">
+              <label>Preferred Mode</label>
+              <div class="input-wrap select-wrap"><i class="fa-solid fa-display"></i>
+                <select>
+                  <option>Online / Remote</option>
+                  <option>In-Person</option>
+                  <option>Either</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Any Documents to Share <span class="label-hint">(optional)</span></label>
+            <div class="file-upload" onclick="document.getElementById('fileInput2').click()">
+              <input type="file" id="fileInput2" style="display:none" onchange="updateFileLabel2(this)"/>
+              <i class="fa-solid fa-cloud-arrow-up"></i>
+              <p id="fileLabel2">Click to upload relevant documents<br><span>PDF, JPG, PNG up to 5MB</span></p>
+            </div>
+          </div>
+          <label class="checkbox-label"><input type="checkbox" required/> I confirm this request is genuine and I consent to sharing this information with verified volunteers.</label>
+          <button type="submit" class="btn-primary btn-full"><i class="fa-solid fa-circle-question"></i> Submit Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!--  PAGE: CATEGORIES                                  -->
+<!-- ═══════════════════════════════════════════════════ -->
+<main id="page-categories" class="page">
+  <section class="inner-hero inner-hero-neutral">
+    <div class="container">
+      <span class="section-tag">Explore</span>
+      <h1>Help Categories</h1>
+      <p>Browse all available categories and discover requests and volunteers in each area of support.</p>
+    </div>
+  </section>
+  <section class="form-section">
+    <div class="container">
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterCat(this,'all')">All</button>
+        <button class="filter-btn" onclick="filterCat(this,'edu')">Education</button>
+        <button class="filter-btn" onclick="filterCat(this,'health')">Healthcare</button>
+        <button class="filter-btn" onclick="filterCat(this,'tech')">Technical</button>
+        <button class="filter-btn" onclick="filterCat(this,'event')">Events</button>
+        <button class="filter-btn" onclick="filterCat(this,'legal')">Legal</button>
+      </div>
+
+      <!-- Category Sections -->
+      <div class="cat-section" data-cat="edu">
+        <div class="cat-section-header">
+          <div class="cat-section-icon edu"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div>
+            <h2>Education</h2>
+            <p>Tutoring, mentoring, digital literacy, scholarship guidance, and more.</p>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1200&q=80" alt="Education" class="cat-banner"/>
+        <div class="requests-grid">
+          <div class="request-card"><span class="req-badge req-open">Open</span><h4>Need maths tutor for Class 10 board exam</h4><p>Looking for someone who can tutor online for 3 hours/week until March.</p><div class="req-meta"><span><i class="fa-solid fa-location-dot"></i> Pune</span><span><i class="fa-solid fa-clock"></i> Posted 2 days ago</span></div></div>
+          <div class="request-card"><span class="req-badge req-open">Open</span><h4>English speaking practice partner needed</h4><p>Adult learner seeking weekly video call sessions to improve spoken English.</p><div class="req-meta"><span><i class="fa-solid fa-location-dot"></i> Nagpur</span><span><i class="fa-solid fa-clock"></i> Posted 5 days ago</span></div></div>
+          <div class="request-card"><span class="req-badge req-filled">Filled</span><h4>Computer basics training for senior citizens</h4><p>Local community center needed a volunteer to run weekly sessions.</p><div class="req-meta"><span><i class="fa-solid fa-location-dot"></i> Mumbai</span><span><i class="fa-solid fa-clock"></i> Posted 1 week ago</span></div></div>
+        </div>
+      </div>
+
+      <div class="cat-section" data-cat="health">
+        <div class="cat-section-header">
+          <div class="cat-section-icon health"><i class="fa-solid fa-heart-pulse"></i></div>
+          <div><h2>Healthcare</h2><p>Medical advice, mental health support, first aid, and health camps.</p></div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=1200&q=80" alt="Healthcare" class="cat-banner"/>
+        <div class="requests-grid">
+          <div class="request-card"><span class="req-badge req-open">Open</span><h4>Diabetic patient needs dietary consultation</h4><p>Elderly person needs advice on meal planning for Type 2 diabetes management.</p><div class="req-meta"><span><i class="fa-solid fa-location-dot"></i> Nashik</span><span><i class="fa-solid fa-clock"></i> Posted 1 day ago</span></div></div>
+          <div class="request-card"><span class="req-badge req-open">Open</span><h4>Mental health counselor for youth group</h4><p>Youth center needs a part-time counselor for weekly sessions with teenagers.</p><div class="req-meta"><span><i class="fa-solid fa-location-dot"></i> Pune</span><span><i class="fa-solid fa-clock"></i> Posted 3 days ago</span></div></div>
+        </div>
+      </div>
+
+      <div class="cat-section" data-cat="tech">
+        <div class="cat-section-header">
+          <div class="cat-section-icon tech"><i class="fa-solid fa-laptop-code"></i></div>
+          <div><h2>Technical Support</h2><p>IT help, web development, software guidance, and digital tools.</p></div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1200&q=80" alt="Technical" class="cat-banner"/>
+        <div class="requests-grid">
+          <div class="request-card"><span class="req-badge req-open">Open</span><h4>Website needed for small NGO</h4><p>Small organization needs a basic informational website built for free.</p><div class="req-meta"><span><i class="fa-solid fa-location-dot"></i> Aurangabad</span><span><i class="fa-solid fa-clock"></i> Posted 4 days ago</span></div></div>
+          <div class="request-card"><span class="req-badge req-urgent">Urgent</span><h4>Data recovery from old laptop</h4><p>Flood-affected family needs help recovering important documents from damaged device.</p><div class="req-meta"><span><i class="fa-solid fa-location-dot"></i> Kolhapur</span><span><i class="fa-solid fa-clock"></i> Posted 1 day ago</span></div></div>
+        </div>
+      </div>
+
+      <div class="cat-section" data-cat="event">
+        <div class="cat-section-header">
+          <div class="cat-section-icon event"><i class="fa-solid fa-calendar-check"></i></div>
+          <div><h2>Event Volunteering</h2><p>Fundraisers, community drives, awareness campaigns, and social events.</p></div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1200&q=80" alt="Events" class="cat-banner"/>
+        <div class="requests-grid">
+          <div class="request-card"><span class="req-badge req-open">Open</span><h4>Blood donation camp — 10 volunteers needed</h4><p>Organizing a camp on April 5th at Shivaji Nagar. Need help with registration and logistics.</p><div class="req-meta"><span><i class="fa-solid fa-location-dot"></i> Pune</span><span><i class="fa-solid fa-clock"></i> Posted 2 days ago</span></div></div>
+        </div>
+      </div>
+
+      <div class="cat-section" data-cat="legal">
+        <div class="cat-section-header">
+          <div class="cat-section-icon legal"><i class="fa-solid fa-scale-balanced"></i></div>
+          <div><h2>Legal / Counseling</h2><p>Pro bono legal aid, rights awareness, and counseling support.</p></div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1200&q=80" alt="Legal" class="cat-banner"/>
+        <div class="requests-grid">
+          <div class="request-card"><span class="req-badge req-open">Open</span><h4>Legal guidance for property dispute</h4><p>Low-income family needs help understanding their rights in a landlord dispute.</p><div class="req-meta"><span><i class="fa-solid fa-location-dot"></i> Mumbai</span><span><i class="fa-solid fa-clock"></i> Posted 6 days ago</span></div></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!--  PAGE: NGO COLLABORATION                           -->
+<!-- ═══════════════════════════════════════════════════ -->
+<main id="page-ngo" class="page">
+  <section class="inner-hero inner-hero-green">
+    <div class="container">
+      <span class="section-tag light">Organizations</span>
+      <h1>NGO Collaboration Hub</h1>
+      <p>Post your requirements, find dedicated volunteers, and amplify your social impact.</p>
+    </div>
+  </section>
+  <section class="form-section">
+    <div class="container">
+
+      <!-- Featured NGOs -->
+      <div class="section-header">
+        <span class="section-tag">Our Partners</span>
+        <h2>NGOs Currently Active</h2>
+      </div>
+      <div class="ngo-cards-grid">
+        <div class="ngo-card">
+          <div class="ngo-card-img"><img src="https://images.unsplash.com/photo-1593113630400-ea4288922559?w=400&q=80" alt="Education NGO"/></div>
+          <div class="ngo-card-body">
+            <span class="cat-icon edu ngo-cat-badge"><i class="fa-solid fa-graduation-cap"></i></span>
+            <h3>Shiksha Foundation</h3>
+            <p>Providing free education to underprivileged children across Maharashtra. Currently seeking teachers and mentors.</p>
+            <div class="ngo-needs"><span>Tutors needed: 12</span><span>Events: 3</span></div>
+            <button class="btn-outline btn-sm" onclick="showModal('ngo1')">Connect <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+        <div class="ngo-card">
+          <div class="ngo-card-img"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&q=80" alt="Health NGO"/></div>
+          <div class="ngo-card-body">
+            <span class="cat-icon health ngo-cat-badge"><i class="fa-solid fa-heart-pulse"></i></span>
+            <h3>Arogya Seva Trust</h3>
+            <p>Running free healthcare camps in rural areas. Looking for doctors, nurses, and support volunteers.</p>
+            <div class="ngo-needs"><span>Doctors needed: 4</span><span>Camps this month: 2</span></div>
+            <button class="btn-outline btn-sm" onclick="showModal('ngo2')">Connect <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+        <div class="ngo-card">
+          <div class="ngo-card-img"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=400&q=80" alt="Tech NGO"/></div>
+          <div class="ngo-card-body">
+            <span class="cat-icon tech ngo-cat-badge"><i class="fa-solid fa-laptop-code"></i></span>
+            <h3>Digital India Seva</h3>
+            <p>Bridging the digital divide by training rural communities. Need IT trainers and web developers.</p>
+            <div class="ngo-needs"><span>Trainers needed: 8</span><span>Locations: 5</span></div>
+            <button class="btn-outline btn-sm" onclick="showModal('ngo3')">Connect <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Post Requirements Form -->
+      <div class="section-header" style="margin-top:4rem">
+        <span class="section-tag">For NGOs</span>
+        <h2>Post Your Requirements</h2>
+        <p>Are you an NGO? Post your volunteer needs and reach thousands of registered helpers.</p>
+      </div>
+      <div class="form-card standalone" style="max-width:760px;margin:0 auto">
+        <form class="form" onsubmit="handleFormSubmit(event,'ngo')">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Organization Name</label>
+              <div class="input-wrap"><i class="fa-solid fa-building-ngo"></i><input type="text" placeholder="Your NGO name" required/></div>
+            </div>
+            <div class="form-group">
+              <label>Contact Person</label>
+              <div class="input-wrap"><i class="fa-solid fa-user"></i><input type="text" placeholder="Name of coordinator" required/></div>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Email Address</label>
+              <div class="input-wrap"><i class="fa-solid fa-envelope"></i><input type="email" placeholder="ngo@example.org" required/></div>
+            </div>
+            <div class="form-group">
+              <label>Category of Need</label>
+              <div class="input-wrap select-wrap"><i class="fa-solid fa-tag"></i>
+                <select required>
+                  <option value="">Select category</option>
+                  <option>Education</option>
+                  <option>Healthcare</option>
+                  <option>Technical Support</option>
+                  <option>Event Volunteering</option>
+                  <option>Legal / Counseling</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Number of Volunteers Needed</label>
+            <div class="input-wrap"><i class="fa-solid fa-users"></i><input type="number" min="1" placeholder="e.g. 5" required/></div>
+          </div>
+          <div class="form-group">
+            <label>Requirement Description</label>
+            <div class="textarea-wrap"><i class="fa-solid fa-pen"></i><textarea rows="5" placeholder="Describe what volunteers will do, duration, skills needed, and impact of their contribution..." required></textarea></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Location</label>
+              <div class="input-wrap"><i class="fa-solid fa-location-dot"></i><input type="text" placeholder="City, State" required/></div>
+            </div>
+            <div class="form-group">
+              <label>Deadline / Event Date</label>
+              <div class="input-wrap"><i class="fa-solid fa-calendar"></i><input type="date"/></div>
+            </div>
+          </div>
+          <button type="submit" class="btn-primary btn-full"><i class="fa-solid fa-building-ngo"></i> Post Requirement</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!--  SUCCESS TOAST                                     -->
+<!-- ═══════════════════════════════════════════════════ -->
+<div class="toast" id="toast">
+  <i class="fa-solid fa-circle-check"></i>
+  <span id="toastMsg">Submitted successfully!</span>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!--  NGO CONNECT MODAL                                 -->
+<!-- ═══════════════════════════════════════════════════ -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+  <div class="modal" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
