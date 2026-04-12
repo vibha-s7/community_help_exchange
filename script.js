@@ -4,8 +4,7 @@
    bookmarks, switch account, settings, dark mode, etc.
    ===================================================== */
 
-const API = "https://chebackend-production.up.railway.app/api";
-/* ════════════════════════════════════════════════════
+const API = "https://chebackend-production.up.railway.app/api";/* ════════════════════════════════════════════════════
    STATE
    ════════════════════════════════════════════════════ */
 let allRequests = [];   // cached from backend
